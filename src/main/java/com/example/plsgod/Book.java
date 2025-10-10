@@ -5,7 +5,8 @@ import java.util.List;
 class Book {
     private String title;
     private List<Author> authors = new ArrayList<>();
-    private List<Element> elements = new ArrayList<>();
+    private List<Chapter> chapters = new ArrayList<>();
+    private TableOfContents toc;
 
     public Book(String title) {
         this.title = title;
@@ -15,8 +16,18 @@ class Book {
         authors.add(author);
     }
 
-    public void addContent(Element element) {
-        elements.add(element);
+    public int createChapter(String name) {
+        Chapter chapter = new Chapter(name);
+        chapters.add(chapter);
+        return chapters.indexOf(chapter);
+    }
+
+    public Chapter getChapter(int index) {
+        return chapters.get(index);
+    }
+
+    public void setTableOfContents(TableOfContents toc) {
+        this.toc = toc;
     }
 
     public void print() {
@@ -25,9 +36,12 @@ class Book {
         for (Author a : authors) {
             a.print();
         }
-        System.out.println("Contents:");
-        for (Element e : elements) {
-            e.print();
+        if (toc != null) {
+            toc.print();
+        }
+        System.out.println("Chapters:");
+        for (Chapter c : chapters) {
+            c.print();
         }
     }
 }

@@ -1,14 +1,7 @@
 package com.example.plsgod;
 
-class TableOfContents extends Element {
-    private String something;
-
-    public TableOfContents(String something) {
-        this.something = something;
-    }
-
-    @Override
+class TableOfContents {
     public void print() {
-        System.out.println("TableOfContents: " + something);
+        System.out.println("Table of Contents");
     }
 }

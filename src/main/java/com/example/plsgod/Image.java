@@ -1,14 +1,14 @@
 package com.example.plsgod;
 
 class Image extends Element {
-    private String url;
+    private String imageName;
 
-    public Image(String url) {
-        this.url = url;
+    public Image(String imageName) {
+        this.imageName = imageName;
     }
 
     @Override
     public void print() {
-        System.out.println("Image: " + url);
+        System.out.println("Imaginea " + imageName);
     }
 }
