@@ -1,14 +1,14 @@
 package com.example.plsgod;
 
 class Table extends Element {
-    private String title;
+    private String something;
 
-    public Table(String title) {
-        this.title = title;
+    public Table(String something) {
+        this.something = something;
     }
 
     @Override
     public void print() {
-        System.out.println("Tabelul " + title);
+        System.out.println("Table: " + something);
     }
 }

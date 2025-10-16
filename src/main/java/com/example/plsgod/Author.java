@@ -2,12 +2,15 @@ package com.example.plsgod;
 
 class Author {
     private String name;
+    private String surname;
 
-    public Author(String name) {
-        this.name = name;
+    public Author(String fullName) {
+        String[] parts = fullName.split(" ", 2);
+        this.name = parts[0];
+        this.surname = parts.length > 1 ? parts[1] : "";
     }
 
     public void print() {
-        System.out.println("Author: " + name);
+        System.out.println("Author: " + name + " " + surname);
     }
 }
