@@ -1,14 +1,17 @@
 package com.example.plsgod;
 
-class Paragraph extends Element {
-    private String text;
+public class Paragraph {
+    private final String text;
+    private AlignStrategy strategy;
 
-    public Paragraph(String text) {
-        this.text = text;
-    }
+    public Paragraph(String text) { this.text = text == null ? "" : text; }
 
-    @Override
-    public void print() {
-        System.out.println("Paragraph: " + text);
+    public void setAlignStrategy(AlignStrategy strategy) { this.strategy = strategy; }
+
+    public String getText() { return text; }
+
+    public void render(Context ctx) {
+        AlignStrategy s = (strategy != null) ? strategy : new AlignLeft();
+        s.render(this, ctx);
     }
 }
