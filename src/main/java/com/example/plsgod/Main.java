@@ -15,7 +15,7 @@ public class Main {
         System.out.println("== P1 (CENTER) ==");
         p1.render(ctx);
 
-        System.out.println("\n== P2 (RIGHT) ==");git
+        System.out.println("\n== P2 (RIGHT) ==");
         p2.render(ctx);
 
         System.out.println("\n== P3 (LEFT) ==");
