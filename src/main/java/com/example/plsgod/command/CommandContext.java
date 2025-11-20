@@ -1,14 +1,16 @@
 package com.example.plsgod.command;
 
-import com.example.plsgod.service.BooksService;
+import com.example.plsgod.model.Book;
+import com.example.plsgod.persistence.CrudRepository;
 
-/** Dependențe comune pe care le folosesc comenzile. */
 public class CommandContext {
-    private final BooksService booksService;
+    private final CrudRepository<Book, Long> books;
 
-    public CommandContext(BooksService booksService) {
-        this.booksService = booksService;
+    public CommandContext(CrudRepository<Book, Long> books) {
+        this.books = books;
     }
 
-    public BooksService books() { return booksService; }
+    public CrudRepository<Book, Long> books() {
+        return books;
+    }
 }

@@ -8,11 +8,12 @@ public class DeleteBookCommand implements Command<Boolean> {
     private final Long id;
 
     public DeleteBookCommand(CommandContext ctx, Long id) {
-        this.ctx = ctx; this.id = id;
+        this.ctx = ctx;
+        this.id = id;
     }
 
     @Override
     public Boolean execute() {
-        return ctx.books().delete(id);
+        return ctx.books().deleteById(id);
     }
 }
