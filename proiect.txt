@@ -1,0 +1,1 @@
+Proiectul meu va crea o aplicatie web care va permite sa tii evidenta reviziilor masinii tale ( vei putea salva in ea cand ,ce si cat a costat fiecare schimbare de piese) , salvand de asemenea si datele in care vor expira actele precum RCA-ul si itp ul . Sper sa reusesc sa integrez si cautare de piese inteligenta.
